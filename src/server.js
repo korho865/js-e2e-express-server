@@ -4,7 +4,7 @@ const path = require('path');
 const utils = require('./utils');
 
 // fn to create express server
-const create = async () => 
+const create = async () => {
 
     // server
     const app = express();
