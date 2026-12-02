@@ -1,5 +1,6 @@
 ---
 <!-- test change for Azure Boards link -->
+link test
 page_type: sample
 languages:
 - javascript
